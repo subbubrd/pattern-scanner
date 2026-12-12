@@ -1,6 +1,6 @@
-# Daily results scan — 2026-12-10
+# Daily results scan — 2026-12-12
 
-NSE announced-results calendar, last 3 days: **2** companies; 2 scored. Filter: market cap > ₹1000 Cr and actually reported **Jun 2026 (Q1 FY27)**. ★ = already tracked.
+NSE announced-results calendar, last 3 days: **1** companies; 1 scored. Filter: market cap > ₹1000 Cr and actually reported **Jun 2026 (Q1 FY27)**. ★ = already tracked.
 
 ## PEAD — earnings surprise (0)
 
