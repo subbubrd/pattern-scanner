@@ -1,4 +1,4 @@
-# Daily results scan — 2026-12-14
+# Daily results scan — 2026-12-15
 
 NSE announced-results calendar, last 3 days: **0** companies; 0 scored. Filter: market cap > ₹1000 Cr and actually reported **Jun 2026 (Q1 FY27)**. ★ = already tracked.
 
